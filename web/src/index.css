@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: #faf7f2;
+    color: #1c241e;
+  }
+  h1, h2, h3, .font-serif-display {
+    font-family: "Fraunces", Georgia, serif;
+  }
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle grain / card elevation */
+.paper-card {
+  background: #ffffff;
+  border: 1px solid #e7e1d6;
+  box-shadow: 0 1px 2px rgba(27, 67, 50, 0.04), 0 8px 24px -12px rgba(27, 67, 50, 0.07);
+}

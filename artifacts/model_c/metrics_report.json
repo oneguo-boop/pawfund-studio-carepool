@@ -1,0 +1,75 @@
+{
+  "antibot_validation": {
+    "lr_roc_auc": 0.9907,
+    "lgb_roc_auc": 0.9865,
+    "lgb_pr_auc": 0.9783,
+    "operating_threshold": 0.4886,
+    "human_fpr_at_threshold": 0.01,
+    "overall_bot_recall_at_1pct_fpr": 0.8767,
+    "recall_by_bot_archetype": {
+      "headless_burst": {
+        "n": 375,
+        "blocked_at_1pct_fpr": 1.0
+      },
+      "playwright_jitter": {
+        "n": 375,
+        "blocked_at_1pct_fpr": 1.0
+      },
+      "macro_replay": {
+        "n": 375,
+        "blocked_at_1pct_fpr": 1.0
+      },
+      "stealth_sybil": {
+        "n": 375,
+        "blocked_at_1pct_fpr": 0.5067
+      }
+    },
+    "model_bytes": 8723
+  },
+  "unit_economics_per_1k_mau": {
+    "conservative": {
+      "gross_raised_per_1k_mau_p10": 112.97,
+      "gross_raised_per_1k_mau_median": 134.33,
+      "gross_raised_per_1k_mau_p90": 155.8,
+      "payment_gateway_fee_median": 2.36,
+      "hosting_inference_cost_free_tier_per_1k_mau": 0.0,
+      "hosting_inference_cost_paid_amortized_per_1k_mau": 0.35,
+      "net_funds_per_1k_mau_median": 131.65,
+      "shelter_rescuer_85pct_share_median": 111.91,
+      "petfinder_platform_15pct_share_median": 19.75,
+      "infra_cost_ratio_pct": 0.261,
+      "roi_multiple_on_infra": 376.2
+    },
+    "base": {
+      "gross_raised_per_1k_mau_p10": 263.93,
+      "gross_raised_per_1k_mau_median": 318.44,
+      "gross_raised_per_1k_mau_p90": 378.2,
+      "payment_gateway_fee_median": 6.32,
+      "hosting_inference_cost_free_tier_per_1k_mau": 0.0,
+      "hosting_inference_cost_paid_amortized_per_1k_mau": 0.35,
+      "net_funds_per_1k_mau_median": 311.81,
+      "shelter_rescuer_85pct_share_median": 265.04,
+      "petfinder_platform_15pct_share_median": 46.77,
+      "infra_cost_ratio_pct": 0.11,
+      "roi_multiple_on_infra": 890.9
+    },
+    "optimistic": {
+      "gross_raised_per_1k_mau_p10": 552.81,
+      "gross_raised_per_1k_mau_median": 658.78,
+      "gross_raised_per_1k_mau_p90": 776.67,
+      "payment_gateway_fee_median": 14.31,
+      "hosting_inference_cost_free_tier_per_1k_mau": 0.0,
+      "hosting_inference_cost_paid_amortized_per_1k_mau": 0.35,
+      "net_funds_per_1k_mau_median": 644.01,
+      "shelter_rescuer_85pct_share_median": 547.4,
+      "petfinder_platform_15pct_share_median": 96.6,
+      "infra_cost_ratio_pct": 0.053,
+      "roi_multiple_on_infra": 1840.0
+    },
+    "llm_api_competitor_comparison": {
+      "typical_vlm_api_cost_per_1k_mau_usd": 150.0,
+      "pawfund_client_onnx_cost_per_1k_mau_usd": 0.35,
+      "cost_reduction_factor": 428.6
+    }
+  }
+}

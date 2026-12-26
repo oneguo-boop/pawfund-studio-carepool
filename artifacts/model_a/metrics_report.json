@@ -1,0 +1,256 @@
+{
+  "dataset_rows": 14993,
+  "unique_rescuers": 5595,
+  "leakage_audit": {
+    "naive_stratified_kfold_auc": 0.7812,
+    "honest_rescuer_group_kfold_auc": 0.7438,
+    "inflation_gap": 0.0374
+  },
+  "classification_ablation": [
+    {
+      "model": "B0: Constant Prior Baseline",
+      "roc_auc": 0.5,
+      "pr_auc": 0.2799,
+      "brier": 0.2016,
+      "logloss": 0.5929,
+      "ece": 0.0
+    },
+    {
+      "model": "B1: Logistic Regression (Zero-API Base)",
+      "roc_auc": 0.7346,
+      "pr_auc": 0.5169,
+      "brier": 0.1728,
+      "logloss": 0.5214,
+      "ece": 0.0128
+    },
+    {
+      "model": "A-Lite: Browser-JS LightGBM (110 trees, <15KB gz)",
+      "roc_auc": 0.7486,
+      "pr_auc": 0.5339,
+      "brier": 0.1693,
+      "logloss": 0.5121,
+      "ece": 0.012
+    },
+    {
+      "model": "A-Lite + Subgroup-Aware Platt Calibration (Prod)",
+      "roc_auc": 0.7483,
+      "pr_auc": 0.5332,
+      "brier": 0.1692,
+      "logloss": 0.5118,
+      "ece": 0.0043
+    },
+    {
+      "model": "A1: Full LightGBM (Zero-API Base)",
+      "roc_auc": 0.7438,
+      "pr_auc": 0.5298,
+      "brier": 0.1709,
+      "logloss": 0.5164,
+      "ece": 0.0204
+    },
+    {
+      "model": "A2: LightGBM + TF-IDF SVD(24)",
+      "roc_auc": 0.7452,
+      "pr_auc": 0.5297,
+      "brier": 0.1707,
+      "logloss": 0.5149,
+      "ece": 0.0163
+    },
+    {
+      "model": "A3: 3-Model Ensemble (LGBM+CatBoost+XGBoost)",
+      "roc_auc": 0.7509,
+      "pr_auc": 0.5383,
+      "brier": 0.1687,
+      "logloss": 0.5099,
+      "ece": 0.0067
+    }
+  ],
+  "ordinal_qwk": {
+    "ridge_baseline": 0.3519,
+    "a_lite_browser": 0.3833,
+    "a1_full_base": 0.3696,
+    "a2_tfidf": 0.3772,
+    "a3_ensemble": 0.3803
+  },
+  "subgroup_audit": {
+    "species_dog": {
+      "n": 8132,
+      "true_slow_rate": 0.2969,
+      "pred_mean": 0.3009,
+      "bias": 0.0041,
+      "roc_auc": 0.7552,
+      "ece": 0.0057
+    },
+    "species_cat": {
+      "n": 6861,
+      "true_slow_rate": 0.2599,
+      "pred_mean": 0.2556,
+      "bias": -0.0043,
+      "roc_auc": 0.7378,
+      "ece": 0.0049
+    },
+    "age_baby_le3m": {
+      "n": 7952,
+      "true_slow_rate": 0.1846,
+      "pred_mean": 0.1904,
+      "bias": 0.0057,
+      "roc_auc": 0.6975,
+      "ece": 0.0107
+    },
+    "age_juvenile_4_12m": {
+      "n": 4259,
+      "true_slow_rate": 0.3808,
+      "pred_mean": 0.3756,
+      "bias": -0.0053,
+      "roc_auc": 0.6939,
+      "ece": 0.0154
+    },
+    "age_adult_13_36m": {
+      "n": 1824,
+      "true_slow_rate": 0.4282,
+      "pred_mean": 0.4193,
+      "bias": -0.0089,
+      "roc_auc": 0.7388,
+      "ece": 0.0186
+    },
+    "age_senior_gt36m": {
+      "n": 958,
+      "true_slow_rate": 0.3403,
+      "pred_mean": 0.3364,
+      "bias": -0.0039,
+      "roc_auc": 0.7582,
+      "ece": 0.0277
+    },
+    "health_healthy": {
+      "n": 14478,
+      "true_slow_rate": 0.2771,
+      "pred_mean": 0.2773,
+      "bias": 0.0002,
+      "roc_auc": 0.7485,
+      "ece": 0.0021
+    },
+    "health_minor_injury": {
+      "n": 481,
+      "true_slow_rate": 0.3555,
+      "pred_mean": 0.3561,
+      "bias": 0.0006,
+      "roc_auc": 0.7251,
+      "ece": 0.0429
+    },
+    "health_serious_injury": {
+      "n": 34,
+      "true_slow_rate": 0.4118,
+      "pred_mean": 0.4121,
+      "bias": 0.0003,
+      "roc_auc": 0.6429,
+      "ece": 0.0847
+    },
+    "no_photo": {
+      "n": 341,
+      "true_slow_rate": 0.6246,
+      "pred_mean": 0.621,
+      "bias": -0.0036,
+      "roc_auc": 0.6885,
+      "ece": 0.0255
+    },
+    "has_photo": {
+      "n": 14652,
+      "true_slow_rate": 0.2719,
+      "pred_mean": 0.2722,
+      "bias": 0.0003,
+      "roc_auc": 0.7429,
+      "ece": 0.0032
+    },
+    "klang_valley": {
+      "n": 12559,
+      "true_slow_rate": 0.2663,
+      "pred_mean": 0.2668,
+      "bias": 0.0006,
+      "roc_auc": 0.7512,
+      "ece": 0.0046
+    },
+    "outside_klang_valley": {
+      "n": 2434,
+      "true_slow_rate": 0.3505,
+      "pred_mean": 0.349,
+      "bias": -0.0015,
+      "roc_auc": 0.7187,
+      "ece": 0.019
+    }
+  },
+  "carepool_lift": {
+    "base_slow_rate": 0.2799,
+    "naive_top20_slow_precision": 0.4079,
+    "ml_top20_slow_precision": 0.5687,
+    "ml_lift_vs_random": 2.03,
+    "ml_lift_vs_naive_rule": 1.39,
+    "ml_capture_of_all_long_stay_pets_in_top20": 0.4062
+  },
+  "top_features": [
+    [
+      "PhotoPerPet",
+      176
+    ],
+    [
+      "Age",
+      141
+    ],
+    [
+      "Breed1",
+      125
+    ],
+    [
+      "DescLen",
+      94
+    ],
+    [
+      "Sterilized",
+      89
+    ],
+    [
+      "Breed1Freq",
+      79
+    ],
+    [
+      "StateFreq",
+      78
+    ],
+    [
+      "DescWordCount",
+      64
+    ],
+    [
+      "Breed2",
+      59
+    ],
+    [
+      "Quantity",
+      56
+    ],
+    [
+      "AgeXIsDog",
+      56
+    ],
+    [
+      "Fee",
+      48
+    ],
+    [
+      "MaturitySize",
+      44
+    ],
+    [
+      "FurLength",
+      41
+    ],
+    [
+      "DescPositiveHits",
+      37
+    ]
+  ],
+  "browser_bundle_bytes": {
+    "cls_raw": 32918,
+    "cls_gz": 9856,
+    "reg_raw": 30008,
+    "reg_gz": 8817
+  }
+}

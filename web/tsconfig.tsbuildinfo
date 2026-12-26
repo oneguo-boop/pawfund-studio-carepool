@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/CarePoolShelterTab.tsx","./src/components/PawBattleTab.tsx","./src/components/ScienceEconomicsTab.tsx","./src/components/StudioAndTwinTab.tsx","./src/components/WidgetSimulatorTab.tsx","./src/ml/modelA.ts","./src/ml/modelB.ts","./src/ml/modelC.ts"],"version":"5.8.3"}

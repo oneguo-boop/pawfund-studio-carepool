@@ -1,0 +1,19 @@
+# Raw competition starter datasets (never redistribute raw datasets per Competition Rules 4b)
+data/
+*.zip
+*.tar.gz
+
+# Node / Web build artifacts
+web/node_modules/
+web/dist/
+web/public/ort/
+
+# Intermediate video rendering segments & temporary files
+video/segments/
+video/*.mp4
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.key
+*.enc
