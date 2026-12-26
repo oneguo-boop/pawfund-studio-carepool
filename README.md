@@ -2,6 +2,7 @@
 
 > Open-source submission for **[PetFinder.my - AI Fur Good](https://www.kaggle.com/competitions/petfinder-ai-fur-good)**  
 > **Live Web App & Widget Demo**: [https://lukaslabs.top/pawfund/](https://lukaslabs.top/pawfund/) · **Static CDN Mirror**: [https://oneguo-boop.github.io/pawfund-studio-carepool/](https://oneguo-boop.github.io/pawfund-studio-carepool/)  
+> **Video Walkthrough (2m 33s)**: [https://youtu.be/Rx2Bg7FHdec](https://youtu.be/Rx2Bg7FHdec)  
 > **Reproducible Kaggle Notebook**: [ahuiguo/pawfund-studio-carepool-ai-fur-good](https://www.kaggle.com/code/ahuiguo/pawfund-studio-carepool-ai-fur-good)  
 > **Code License**: MIT · **Documentation License**: CC BY 4.0 · **Model Backbones**: MIT (`ConvNeXt-Tiny`) & Apache-2.0 (`MobileNetV3-Small`)
 

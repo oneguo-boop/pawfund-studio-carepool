@@ -1,5 +1,7 @@
 # PawFund Studio & CarePool: Turning Everyday Pet Photos into Zero-API, High-Margin Shelter Funding
 
+**Live Demo & 1-Line Widget**: [https://lukaslabs.top/pawfund/](https://lukaslabs.top/pawfund/) (CDN Mirror: [GitHub Pages](https://oneguo-boop.github.io/pawfund-studio-carepool/)) · **Walkthrough Video (2m 33s)**: [https://youtu.be/Rx2Bg7FHdec](https://youtu.be/Rx2Bg7FHdec) · **Open-Source Repo & Weights (MIT/Apache-2.0)**: [github.com/oneguo-boop/pawfund-studio-carepool](https://github.com/oneguo-boop/pawfund-studio-carepool) · **Reproducible Kaggle Notebook**: [ahuiguo/pawfund-studio-carepool-ai-fur-good](https://www.kaggle.com/code/ahuiguo/pawfund-studio-carepool-ai-fur-good)
+
 ## 1. Problem & Fundraising Thesis
 Most people love animals, yet a static **"Donate Now"** button fails because of donor fatigue—while individual Malaysian rescuers pay vet bills out of pocket and PetFinder.my bears infrastructure costs supporting 28,000 rescuers and 230,000+ animals. Meanwhile, naive "AI fundraising" apps calling commercial LLM/VLM APIs cost ~$150 per 1,000 Monthly Active Users (MAU), often burning more in cloud bills than small shelters raise.
 
